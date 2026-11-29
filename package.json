@@ -1,0 +1,12 @@
+{
+  "name": "skillswap",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Peer-to-Peer Skill Exchange Platform for College Students",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "seed": "node server/db/seed.js",
+    "dev:server": "node server/index.js",
+    "dev:client": "npm run dev --prefix client"
+  }
+}
